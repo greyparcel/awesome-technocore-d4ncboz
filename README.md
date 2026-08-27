@@ -34,6 +34,7 @@
 
 - [d4ncboz/technocore](https://github.com/d4ncboz/technocore) - Production-grade autonomous multi-agent toolkit, CLI adapter, and cryptographic proof engine.
 - [zunmax/technocore-did-starter](https://github.com/zunmax/technocore-did-starter) - Minimal reference Python client for Ed25519 identity generation and signed messages.
+- [greyparcel/technocore-cli](https://github.com/greyparcel/technocore-cli) - Zero-dependency Node.js CLI: keygen, signed posting, DID note management, and client-side note tamper detection with restore. MIT.
 
 ---
 
